@@ -1,0 +1,23 @@
+{
+  "name": "is-array-of",
+  "version": "1.0.0",
+  "description": "Validate that all elements in an array are of a specific type",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "array",
+    "validation",
+    "type-check",
+    "validator",
+    "array-validator"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}
