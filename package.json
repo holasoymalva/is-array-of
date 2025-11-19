@@ -1,5 +1,5 @@
 {
-  "name": "is-array-of",
+  "name": "is-array-of-type",
   "version": "1.0.0",
   "description": "Validate that all elements in an array are of a specific type",
   "main": "index.js",
